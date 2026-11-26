@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Práctica 15 - Notificaciones</string>
+    <string name="default_fcm_channel_id">fcm_push_channel</string>
+</resources>
